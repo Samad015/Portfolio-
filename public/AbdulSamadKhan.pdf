@@ -1,371 +1,114 @@
-%PDF-1.3
-%âãÏÓ
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/PageMode /UseNone
-/Pages 2 0 R
-/Type /Catalog
+/F1 2 0 R /F2 3 0 R
 >>
 endobj
 2 0 obj
 <<
-/Count 1
-/Kids [ 3 0 R ]
-/Type /Pages
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
 >>
 endobj
 3 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R ]
-/Contents 8 0 R
-/MediaBox [ 0 0 595.2756 841.8898 ]
-/Parent 2 0 R
-/Resources <<
-/Font 9 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (mailto\072abdulsamadkhan9897\100gmail\056com)
->>
-/Border [ 0 0 0 ]
-/Rect [ 284.7955 732.2898 446.6005 744.8898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (mailto:abdulsamadkhan9897@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 331.8853 745.5994 465.9523 756.0394 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057Samad015)
->>
-/Border [ 0 0 0 ]
-/Rect [ 52 714.7898 84.676 727.3898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://portfolio-seven-pi-hwd66edrn9.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 239.7654 734.5994 271.677 745.0394 ] /Subtype /Link /Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057www\056linkedin\056com\057in\057abdul\055samad\055khan\055aa5386316)
->>
-/Border [ 0 0 0 ]
-/Rect [ 93.244 714.7898 132.934 727.3898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/Samad015)
+>> /Border [ 0 0 0 ] /Rect [ 283.6134 734.5994 310.6878 745.0394 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057tameer\055fabricator\056onrender\056com)
->>
-/Border [ 0 0 0 ]
-/Rect [ 286.192 437.2898 336.3715 449.8898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://www.linkedin.com/in/abdul-samad-khan-aa5386316/)
+>> /Border [ 0 0 0 ] /Rect [ 322.6242 734.5994 355.5102 745.0394 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
-/Length 5711
+/A <<
+/S /URI /Type /Action /URI (https://tameerfabricators.com)
+>> /Border [ 0 0 0 ] /Rect [ 248.2338 502.1994 289.8111 512.6394 ] /Subtype /Link /Type /Annot
 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 52 768.8898 cm
-q
-.078431 .180392 .266667 rg
-BT 1 0 0 1 0 4 Tm /F2 25 Tf 29 TL (Abdul Samad Khan) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 749.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (MERN Stack Developer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 730.3898 cm
-q
-.082353 .364706 .505882 RG
-n 232.7955 2.6875 m 394.6005 2.6875 l S
-BT 1 0 0 1 0 4 Tm 14.5 TL /F1 10.5 Tf 0 0 0 rg (Bareilly, Uttar Pradesh, India | +91 80771 23471 | ) Tj .082353 .364706 .505882 rg (abdulsamadkhan9897@gmail.com) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 712.8898 cm
-q
-.082353 .364706 .505882 RG
-n 0 2.6875 m 32.676 2.6875 l S
-n 41.244 2.6875 m 80.934 2.6875 l S
-BT 1 0 0 1 0 4 Tm 14.5 TL /F1 10.5 Tf .082353 .364706 .505882 rg (GitHub) Tj 0 0 0 rg ( | ) Tj .082353 .364706 .505882 rg (LinkedIn) Tj T* ET
-Q
-Q
-q
-.078431 .180392 .266667 rg
-BT /F2 11.5 Tf 52 687.3898 Td (Summary) Tj ET
-0 0 0 rg
-BT /F1 10.5 Tf 14.5 TL 52 669.3898 Td (Computer Science student and Software Engineer Intern at LifeAdmin OS. Build full-stack web) Tj T* (applications with React, Node.js, Express.js, and MongoDB. Experience with REST APIs, code review,) Tj T* (testing, and debugging.) Tj ET
-Q
-q
-1 0 0 1 0 -62 cm
-q
-1 0 0 1 52 683.8898 cm
-q
-.078431 .180392 .266667 rg
-BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Experience) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 665.3898 cm
-q
-BT 1 0 0 1 0 4 Tm 14.5 TL /F2 10.5 Tf 0 0 0 rg (Software Engineer Intern | LifeAdmin OS) Tj /F1 10.5 Tf ( | Oct 2026 - Present | Remote) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 633.3898 cm
-q
-BT 1 0 0 1 0 18.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 18.5 Tm /F1 10.5 Tf 14.5 TL (Review and maintain application code, identify technical issues, and suggest changes that make the) Tj T* (code easier to maintain.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 601.3898 cm
-q
-BT 1 0 0 1 0 18.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 18.5 Tm /F1 10.5 Tf 14.5 TL (Test application changes, investigate bugs, and work with the engineering team on fixes and quality) Tj T* (assurance.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 594.3898 cm
-Q
-q
-1 0 0 1 52 579.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 4 Tm /F2 10.5 Tf 14.5 TL (MERN Stack Intern | EduSkills) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 562.3898 cm
-q
-BT 1 0 0 1 0 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 4 Tm /F1 10.5 Tf 14.5 TL (Built REST APIs for login and CRUD operations using Node.js, Express.js, and MongoDB.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 544.8898 cm
-q
-BT 1 0 0 1 0 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 4 Tm /F1 10.5 Tf 14.5 TL (Developed reusable React components for full-stack training projects.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 515.8898 cm
-q
-.078431 .180392 .266667 rg
-BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Projects) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 497.3898 cm
-q
-.082353 .364706 .505882 RG
-n 234.192 2.6875 m 284.3715 2.6875 l S
-BT 1 0 0 1 0 4 Tm 14.5 TL /F2 10.5 Tf 0 0 0 rg (Tameer Fabricator) Tj /F1 10.5 Tf ( | MERN Stack Team Project | ) Tj .082353 .364706 .505882 rg (Live Demo) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 465.3898 cm
-q
-BT 1 0 0 1 0 18.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 18.5 Tm /F1 10.5 Tf 14.5 TL (Co-developed a rolling shutter estimator that uses dimensions to calculate approximate weight and) Tj T* (itemized costs for manual, gear-operated, and motorized shutters.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 433.3898 cm
-q
-BT 1 0 0 1 0 18.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 18.5 Tm /F1 10.5 Tf 14.5 TL (The app lets customers find workshops by city or PIN code and request quotes. Workshop owners can) Tj T* (update rates and view requests in their inbox.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 401.3898 cm
-q
-BT 1 0 0 1 0 18.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 18.5 Tm /F1 10.5 Tf 14.5 TL (The project includes email OTP verification and a Gemini assistant for product questions and cost) Tj T* (estimates.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 394.3898 cm
-Q
-q
-1 0 0 1 52 379.8898 cm
-q
-BT 1 0 0 1 0 4 Tm 14.5 TL /F2 10.5 Tf 0 0 0 rg (Digital Payment System) Tj /F1 10.5 Tf ( | Node.js, Express.js, MongoDB) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 347.8898 cm
-q
-BT 1 0 0 1 0 18.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 12 18.5 Tm /F1 10.5 Tf 14.5 TL (Built APIs for registration, OTP-based login, and wallet transfers. Added balance tracking and) Tj T* (transaction history, and tested the APIs in Postman.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 35.5 cm
-q
-1 0 0 1 52 279.8898 cm
-q
-.078431 .180392 .266667 rg
-BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Technical Skills) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 261.3898 cm
-q
-BT 1 0 0 1 0 4 Tm 14.5 TL /F2 10.5 Tf 0 0 0 rg (Languages) Tj /F1 10.5 Tf ( | Java, JavaScript) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 243.8898 cm
-q
-BT 1 0 0 1 0 4 Tm 14.5 TL /F2 10.5 Tf 0 0 0 rg (Frontend) Tj /F1 10.5 Tf ( | React, HTML, CSS, Tailwind CSS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 226.3898 cm
-q
-BT 1 0 0 1 0 4 Tm 14.5 TL /F2 10.5 Tf 0 0 0 rg (Backend, Database & Tools) Tj /F1 10.5 Tf ( | Node.js, Express.js, MongoDB, Postman, GitHub, VS Code) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 197.3898 cm
-q
-.078431 .180392 .266667 rg
-BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Education) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 178.8898 cm
-q
-BT 1 0 0 1 0 4 Tm 14.5 TL /F2 10.5 Tf 0 0 0 rg (B.Tech in Computer Science and Engineering) Tj /F1 10.5 Tf ( | 2023 - 2027) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 161.3898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (Invertis University, Bareilly, Uttar Pradesh) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 132.3898 cm
-q
-.078431 .180392 .266667 rg
-BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Certifications) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52 113.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (MERN Stack Development Internship Certificate | EduSkills) Tj T* ET
-Q
-Q
- 
-
-Q
-
-Q
-
-endstream
 endobj
 9 0 obj
 <<
-/F1 10 0 R
-/F2 11 0 R
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R ] /Contents 13 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
 >>
 endobj
 10 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/PageMode /UseNone /Pages 12 0 R /Type /Catalog
 >>
 endobj
 11 0 obj
 <<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
+/Author (Abdul Samad Khan) /CreationDate (D:20261213211917+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261213211917+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Abdul Samad Khan | Resume) /Trapped /False
 >>
 endobj
 12 0 obj
 <<
-/Author (Abdul Samad Khan)
-/CreationDate (D\07220261120183622\05305\04700\047)
-/Creator (\050unspecified\051)
-/Keywords ()
-/ModDate (D\07220261120183622\05305\04700\047)
-/Producer (ReportLab PDF Library \055 \050opensource\051)
-/Subject (\050unspecified\051)
-/Title (Abdul Samad Khan \174 Resume)
-/Trapped /False
+/Count 1 /Kids [ 9 0 R ] /Type /Pages
 >>
 endobj
+13 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2197
+>>
+stream
+Gau0DgK*>m'Rf-pc6I1cC\dB^'ge;0%$re/?0tgD;/@Q+i(M(Q$$=G4pIMi&^]S1><u/>S=ZZFnmsU3i^qpo8mqDfAP/+86"GdN/%#A]1OIX3B3V[nc2BtB:,[hOD&-SS=3K]6oiFUL/mD/D1,eb4"5+)'?G<J1+3QZ.V#Ef.TYe_Z$$!T&Jg]/^E6bK"$E-OLiRN,d?cjW)kB_`;e?Qf.^NZO8!Yl;F>=(o=u%a>4,Z+Md/:Y,q?f6J-sD0kNX&A"^P,Bu^K(5A\T,%hSB`Gfi(Z)$UnS?c@b=%cRY7/(B]$dgtP/%S5j&BE9,_UK4=[=e-OKW%^HE1n/JfI[!$kAYZ4CW>uDhLKAjBas*kAkX`a(mPu:!'7X-DsIpa?Qu#X$3C:;j5Tsblh]);eBSY"RN#Cs1X@D>+6hmcg)6SBjp(Q+$DZPRGsQ^nVH'>Yh*n1r684b/CQgW5(T&3S[@C5WY9)#0pu_?8E;?c,^3>la?J_o&eDactR9ng`YO3r]Im=W.o%?g[G;u1!SIOV(FEMkV%e952`UW$XD,;lS@@>D.'EP:SbbkQl%;j.,'[k&K$?:m,g+`>A;!KJ:E'rO$4n\=MlL0)kqgi;_]D8p]IY,[!UTL7KUa6.tW)*r'@bF:Q6_&0tV@8,o10.#?AHm-3P:In9%*LXa)3,W#34=JTQO?(,A`BX<J_d$jeosn/SnG^+_lUuO,GE)e@T/rCA^44(GuY2/okl^R2gDc`6*9'a15ll+*fks\nI6t)A\^s+0UbT9/usr!?\AHt]4K6?d,-LVEaG<.(dK%N^p#b5(a,6.(l&,0Rl9lKri.*;3"+7&QEuje7Y:g93no`I*K&K9B,g%A<*eTZ^oU-IJ[ZcmRcU&7F(PCZYE\g[IVHaD]#pI@$M/D#p`=/:iVT$(r+eEbN/![O@?7hPYcX)eo@'tgYhNMD!4Gj+5b;-DG8^/bcM<D>B*Aq/.b6R`oR:[6=/i9uGe7hG4rg7R1SIqMFP)6]Q"3&+L;h!tJe`-2*VnH9Z%^e,1&`=^n?B8DV'bGm9PrHrjr2%#3;Mn^$(`bA]TrX9U1%M*Dh2.`6:6Xi`%N5L<!"_7N45n-;4_iS^LO/@R[&2]Dn>g7S#@_W_-9Eg#g6GKh)UbC:?H#dgH;C_W`K/MmXoP0UeSsETd2YYG>)3LHu5g6#o)u0;fnqH!4L-c"1W[X2?g;<mXmcs\o+Qkg$s?T2;7]@lg45Ud.I%D+"(aW&p=J<-<EQ@bnUI<Q%R3O.B*5\j5>nn.IV@h214H,DofC\>#fSrJ@7%<L*k^^D9KMP+Hq[o<MGB%+BsOlegM"3%-@&6[CuH[!4L]9oD<2Z4q.`ggk,t[CcToB%G\9\\+]\:GX;f"g1PM2/#?>?F0#9E/NG(K`oD4@n]L1R+o9nAReH'(EW`5OduRJ++8c\l#1ZSZiu(kq6*Bu-(6)9VQ1D1HJR84-RW[?Fk[6_;?X;KeMlL">o>S<"ifY&S?`*0bD"q/[&q.uS3MZ8p>(S:]Se1Ki=,dPgdW]W\n'cWnT%@8?heOO=WkK('C'bao.9<);*iA[n.RQ[)j3ctcTRC[]i1`]U@L\Ob+55Zc1nCrS7CkAk>!fVH0r)CO<d-SX]L3q/VJL<hJ$HR[\F8E?.[IW*(UMH;+UkN:0d(3pgD2c."$YWIQX&&dNi%FLLr-I^'gVrT[`Fm>>7.XE^pDppfMaus'&/9u]iT_,^;gGgk`Y=+*I/1X=fuK=+3`KiYF<]jan=daJ/`McV5eOeFj5FO`=mu*Y$[&(Wl9K;buLC/rfu@,NXU46<XuNo$_4H$hp=DEGZqNL=;[4[i8`p4TT5\;8*B%u$A9(U<jT%1!o`olGO=fg[rZB_)AKgYm5`-Ld9CALpGf;N;YC*k*_QBU0P>N^&h^MN=>m)(O3,AO!J<?i+@2F!\E]+6520I8]9`!m,!/([FpHTl_B.)9]@F[1h'8ko8kU2`o[^btH/222cc2]Znh/4Hd5A1V)"<)LrV!La)XqBu[6!VnYd4GHXd8^R`D<ZBa3!Q1ZHpsBWtb#0W&Bt<cEc&cJS'L(:A$m7feXl7P/E']=BDW?F16ebDYscdA-*.Gg\5g_r0c+A:QW!F!j514%r6_ZLB6:X385Yp'"*=:59gBM8MW=Gok"AAT/?;g$50bmP&JY=o7uhHBiq!B`I]aOT_:]r60s;(/faco8hE%T~>endstream
+endobj
 xref
-0 13
+0 14
 0000000000 65535 f 
-0000000015 00000 n 
-0000000083 00000 n 
-0000000142 00000 n 
-0000000377 00000 n 
-0000000573 00000 n 
-0000000759 00000 n 
-0000000992 00000 n 
-0000001199 00000 n 
-0000006962 00000 n 
-0000007005 00000 n 
-0000007113 00000 n 
-0000007226 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000508 00000 n 
+0000000708 00000 n 
+0000000887 00000 n 
+0000001094 00000 n 
+0000001275 00000 n 
+0000001522 00000 n 
+0000001592 00000 n 
+0000001888 00000 n 
+0000001948 00000 n 
 trailer
 <<
-/Size 13
-/Root 1 0 R
-/Info 12 0 R
-/ID [ <e9bd11bf6806b3287e4c92ba0a9e6309> <e9bd11bf6806b3287e4c92ba0a9e6309> ]
+/ID 
+[<750dc0b611f2b23d1259fb6fc9707fac><750dc0b611f2b23d1259fb6fc9707fac>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 11 0 R
+/Root 10 0 R
+/Size 14
 >>
 startxref
-7561
+4237
 %%EOF
