@@ -126,7 +126,7 @@ const openSource = {
       description:
         "A MERN marketplace for rolling shutters, with a product catalog, quote requests, a dealer directory, and workshop tools.",
       language: "JavaScript",
-      demo: "tameerfabricators.com"
+      demo: "https://tameerfabricators.com"
     },
     {
       name: "Digital-Payment-System",
